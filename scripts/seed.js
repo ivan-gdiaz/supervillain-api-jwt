@@ -19,7 +19,7 @@ async function main() {
 
   const nefario = await Villain.create({ name: 'Dr. Nefario', alias: 'El Científico Loco', evilLevel: 9000 });
   await Villain.create({ name: 'Gru', alias: 'El Ladrón de la Luna', evilLevel: 8000 });
-  const lair = await Lair.create({ villain: nefario._id, name: 'Volcán Inactivo #4', location: 'Isla de Pascua' });
+  const lair = await Lair.create({ villain: nefario._id, name: 'Volcán Inactivo #4', location: 'Isla de Pascua', latitude: -27.1127, longitude: -109.3497 });
   await Minion.create([
     { lair: lair._id, name: 'Bob', eyeCount: 2, expendable: true },
     { lair: lair._id, name: 'Kevin', eyeCount: 1, expendable: true }

@@ -147,3 +147,15 @@ Si una credencial del repositorio de origen sigue activa, rótala en Atlas: borr
 - [Blueprints de Render](https://render.com/docs/blueprint-spec)
 
 Versiones de partida: supervillain-api-simplificada `860d5f8`; moviesAppAuth/master `4c2e3b0`.
+
+## Coordenadas de las guaridas (mapa del frontend)
+
+El modelo `Lair` añade `latitude` (número entre −90 y 90) y `longitude` (entre −180 y 180). Ambas son opcionales, con valor `null` por defecto. Se guardan en el mismo documento de MongoDB y se admiten en POST/PUT; las lecturas también las devuelven.
+
+```json
+{ "name": "Mazmorra del eclipse", "location": "Toledo", "latitude": 39.8628, "longitude": -4.0273 }
+```
+
+La pareja debe estar completa; para quitarla envía ambos campos a `null`. El valor cero es válido. Se rechazan textos, booleanos, números no finitos y coordenadas fuera de rango. Un PUT puede modificar solo una componente si la otra ya existe.
+
+Los documentos antiguos siguen funcionando sin migración ni posiciones inventadas. En [villains_front_end](https://github.com/ivan-gdiaz/villains_front_end), pulsa **Editar ubicación** para situarlos en el mapa. El seed incluye coordenadas aproximadas e ilustrativas de Isla de Pascua para la guarida ficticia; no modifica registros existentes. No es necesario ejecutar `seed --force`.

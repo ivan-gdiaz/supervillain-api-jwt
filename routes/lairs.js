@@ -8,7 +8,7 @@ const minionsRouter = require('./minions');
 const devicesRouter = require('./devices');
 const pick = require('../utils/pick');
 
-const FIELDS = ['name', 'location'];
+const FIELDS = ['name', 'location', 'latitude', 'longitude'];
 
 // Middleware: busca la guarida de la URL, comprobando que pertenece al villano (req.villain)
 function loadLair(req, res, next) {
