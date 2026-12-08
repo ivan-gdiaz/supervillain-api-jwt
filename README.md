@@ -158,4 +158,15 @@ El modelo `Lair` añade `latitude` (número entre −90 y 90) y `longitude` (ent
 
 La pareja debe estar completa; para quitarla envía ambos campos a `null`. El valor cero es válido. Se rechazan textos, booleanos, números no finitos y coordenadas fuera de rango. Un PUT puede modificar solo una componente si la otra ya existe.
 
-Los documentos antiguos siguen funcionando sin migración ni posiciones inventadas. En [villains_front_end](https://github.com/ivan-gdiaz/villains_front_end), pulsa **Editar ubicación** para situarlos en el mapa. El seed incluye coordenadas aproximadas e ilustrativas de Isla de Pascua para la guarida ficticia; no modifica registros existentes. No es necesario ejecutar `seed --force`.
+Los documentos antiguos siguen funcionando sin migración ni posiciones inventadas. En [villains_front_end](https://github.com/ivan-gdiaz/villains_front_end), pulsa **Editar ubicación** para situarlos en el mapa. El seed incluye 150 guaridas ficticias en coordenadas reales de ciudades de GeoNames; no modifica registros existentes. No es necesario ejecutar `seed --force`.
+
+
+## Catálogo ampliado e imágenes de villanos
+
+`npm run seed` carga **50 villanos conocidos**, cada uno con **entre 1 y 5 guaridas**: 150 guaridas, 300 esbirros y 150 máquinas en total. Las ubicaciones son 150 ciudades de 73 países, con latitud/longitud de GeoNames. Las guaridas son ficticias.
+
+Cada villano guarda `imageUrl` en MongoDB: un retrato ilustrado diferente de [Bottts (Pablo Stanley), servido por DiceBear](https://www.dicebear.com/styles/bottts/), con permiso de uso personal y comercial. Todos son SVG de 512 × 512 (1:1). El seed funciona sin contactar con el servidor de imágenes. Consulta [datos, licencias y comandos de recarga](scripts/data/README.md).
+
+`imageUrl` es opcional, admite HTTPS sin credenciales y se acepta en POST/PUT y se devuelve en GET. Los documentos antiguos siguen funcionando sin imagen. El frontend muestra el retrato local si el enlace está vacío o falla.
+
+La carga normal no sobrescribe datos existentes. **Solo para reemplazar los datos de negocio de una base de prácticas**, ejecuta `npm run seed -- --force`; conserva usuarios. En npm el comando es `npm run seed`, no `npm seed`.

@@ -8,7 +8,7 @@ const lairsRouter = require('./lairs');
 const pick = require('../utils/pick');
 const tokenVerify = require('../middleware/tokenVerify');
 
-const FIELDS = ['name', 'alias', 'evilLevel'];
+const FIELDS = ['name', 'alias', 'evilLevel', 'imageUrl'];
 
 // Middleware: busca el villano de la URL y lo guarda en req.villain (404 si no existe).
 // Si el id no es válido, Mongoose lanza un CastError y .catch(next) lo manda a app.js (400).

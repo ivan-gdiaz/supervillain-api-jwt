@@ -1,0 +1,1052 @@
+[
+  {
+    "city": "Shanghai",
+    "countryCode": "CN",
+    "latitude": 31.22222,
+    "longitude": 121.45806,
+    "geonameId": 1796236
+  },
+  {
+    "city": "Chongqing",
+    "countryCode": "CN",
+    "latitude": 29.56026,
+    "longitude": 106.55771,
+    "geonameId": 1814906
+  },
+  {
+    "city": "Chengdu",
+    "countryCode": "CN",
+    "latitude": 30.66667,
+    "longitude": 104.06667,
+    "geonameId": 1815286
+  },
+  {
+    "city": "Beijing",
+    "countryCode": "CN",
+    "latitude": 39.9075,
+    "longitude": 116.39723,
+    "geonameId": 1816670
+  },
+  {
+    "city": "Guangzhou",
+    "countryCode": "CN",
+    "latitude": 23.11667,
+    "longitude": 113.25,
+    "geonameId": 1809858
+  },
+  {
+    "city": "Kinshasa",
+    "countryCode": "CD",
+    "latitude": -4.32758,
+    "longitude": 15.31357,
+    "geonameId": 2314302
+  },
+  {
+    "city": "Istanbul",
+    "countryCode": "TR",
+    "latitude": 41.01384,
+    "longitude": 28.94966,
+    "geonameId": 745044
+  },
+  {
+    "city": "Lagos",
+    "countryCode": "NG",
+    "latitude": 6.45407,
+    "longitude": 3.39467,
+    "geonameId": 2332459
+  },
+  {
+    "city": "Ho Chi Minh City",
+    "countryCode": "VN",
+    "latitude": 10.82302,
+    "longitude": 106.62965,
+    "geonameId": 1566083
+  },
+  {
+    "city": "Lahore",
+    "countryCode": "PK",
+    "latitude": 31.558,
+    "longitude": 74.35071,
+    "geonameId": 1172451
+  },
+  {
+    "city": "Mumbai",
+    "countryCode": "IN",
+    "latitude": 19.07283,
+    "longitude": 72.88261,
+    "geonameId": 1275339
+  },
+  {
+    "city": "São Paulo",
+    "countryCode": "BR",
+    "latitude": -23.5475,
+    "longitude": -46.63611,
+    "geonameId": 3448439
+  },
+  {
+    "city": "Mexico City",
+    "countryCode": "MX",
+    "latitude": 19.42847,
+    "longitude": -99.12766,
+    "geonameId": 3530597
+  },
+  {
+    "city": "Karachi",
+    "countryCode": "PK",
+    "latitude": 24.8608,
+    "longitude": 67.0104,
+    "geonameId": 1174872
+  },
+  {
+    "city": "Delhi",
+    "countryCode": "IN",
+    "latitude": 28.65195,
+    "longitude": 77.23149,
+    "geonameId": 1273294
+  },
+  {
+    "city": "Moscow",
+    "countryCode": "RU",
+    "latitude": 55.75204,
+    "longitude": 37.61781,
+    "geonameId": 524901
+  },
+  {
+    "city": "Dhaka",
+    "countryCode": "BD",
+    "latitude": 23.7104,
+    "longitude": 90.40744,
+    "geonameId": 1185241
+  },
+  {
+    "city": "Seoul",
+    "countryCode": "KR",
+    "latitude": 37.566,
+    "longitude": 126.9784,
+    "geonameId": 1835848
+  },
+  {
+    "city": "Tokyo",
+    "countryCode": "JP",
+    "latitude": 35.6895,
+    "longitude": 139.69171,
+    "geonameId": 1850147
+  },
+  {
+    "city": "Cairo",
+    "countryCode": "EG",
+    "latitude": 30.06263,
+    "longitude": 31.24967,
+    "geonameId": 360630
+  },
+  {
+    "city": "Johannesburg",
+    "countryCode": "ZA",
+    "latitude": -26.20227,
+    "longitude": 28.04363,
+    "geonameId": 993800
+  },
+  {
+    "city": "London",
+    "countryCode": "GB",
+    "latitude": 51.50853,
+    "longitude": -0.12574,
+    "geonameId": 2643743
+  },
+  {
+    "city": "New York City",
+    "countryCode": "US",
+    "latitude": 40.71427,
+    "longitude": -74.00597,
+    "geonameId": 5128581
+  },
+  {
+    "city": "Jakarta",
+    "countryCode": "ID",
+    "latitude": -6.21462,
+    "longitude": 106.84513,
+    "geonameId": 1642911
+  },
+  {
+    "city": "Bengaluru",
+    "countryCode": "IN",
+    "latitude": 12.97194,
+    "longitude": 77.59369,
+    "geonameId": 1277333
+  },
+  {
+    "city": "Hanoi",
+    "countryCode": "VN",
+    "latitude": 21.0245,
+    "longitude": 105.84117,
+    "geonameId": 1581130
+  },
+  {
+    "city": "Taipei",
+    "countryCode": "TW",
+    "latitude": 25.05306,
+    "longitude": 121.52639,
+    "geonameId": 1668341
+  },
+  {
+    "city": "Lima",
+    "countryCode": "PE",
+    "latitude": -12.04318,
+    "longitude": -77.02824,
+    "geonameId": 3936456
+  },
+  {
+    "city": "Bogotá",
+    "countryCode": "CO",
+    "latitude": 4.60971,
+    "longitude": -74.08175,
+    "geonameId": 3688689
+  },
+  {
+    "city": "Hong Kong",
+    "countryCode": "HK",
+    "latitude": 22.27832,
+    "longitude": 114.17469,
+    "geonameId": 1819729
+  },
+  {
+    "city": "Baghdad",
+    "countryCode": "IQ",
+    "latitude": 33.34058,
+    "longitude": 44.40088,
+    "geonameId": 98182
+  },
+  {
+    "city": "Tehran",
+    "countryCode": "IR",
+    "latitude": 35.69439,
+    "longitude": 51.42151,
+    "geonameId": 112931
+  },
+  {
+    "city": "Hyderabad",
+    "countryCode": "IN",
+    "latitude": 17.38405,
+    "longitude": 78.45636,
+    "geonameId": 1269843
+  },
+  {
+    "city": "Rio de Janeiro",
+    "countryCode": "BR",
+    "latitude": -22.90642,
+    "longitude": -43.18223,
+    "geonameId": 3451190
+  },
+  {
+    "city": "Ahmedabad",
+    "countryCode": "IN",
+    "latitude": 23.02579,
+    "longitude": 72.58727,
+    "geonameId": 1279233
+  },
+  {
+    "city": "Abidjan",
+    "countryCode": "CI",
+    "latitude": 5.35444,
+    "longitude": -4.00167,
+    "geonameId": 2293538
+  },
+  {
+    "city": "Sydney",
+    "countryCode": "AU",
+    "latitude": -33.86785,
+    "longitude": 151.20732,
+    "geonameId": 2147714
+  },
+  {
+    "city": "Singapore",
+    "countryCode": "SG",
+    "latitude": 1.28967,
+    "longitude": 103.85007,
+    "geonameId": 1880252
+  },
+  {
+    "city": "Melbourne",
+    "countryCode": "AU",
+    "latitude": -37.814,
+    "longitude": 144.96332,
+    "geonameId": 2158177
+  },
+  {
+    "city": "Dar es Salaam",
+    "countryCode": "TZ",
+    "latitude": -6.82349,
+    "longitude": 39.26951,
+    "geonameId": 160263
+  },
+  {
+    "city": "Saint Petersburg",
+    "countryCode": "RU",
+    "latitude": 59.93863,
+    "longitude": 30.31413,
+    "geonameId": 498817
+  },
+  {
+    "city": "Alexandria",
+    "countryCode": "EG",
+    "latitude": 31.20176,
+    "longitude": 29.91582,
+    "geonameId": 361058
+  },
+  {
+    "city": "Bangkok",
+    "countryCode": "TH",
+    "latitude": 13.75398,
+    "longitude": 100.50144,
+    "geonameId": 1609350
+  },
+  {
+    "city": "Kano",
+    "countryCode": "NG",
+    "latitude": 12.00012,
+    "longitude": 8.51672,
+    "geonameId": 2335204
+  },
+  {
+    "city": "Santiago",
+    "countryCode": "CL",
+    "latitude": -33.45694,
+    "longitude": -70.64827,
+    "geonameId": 3871336
+  },
+  {
+    "city": "Cape Town",
+    "countryCode": "ZA",
+    "latitude": -33.92584,
+    "longitude": 18.42322,
+    "geonameId": 3369157
+  },
+  {
+    "city": "Peshawar",
+    "countryCode": "PK",
+    "latitude": 34.008,
+    "longitude": 71.57849,
+    "geonameId": 1168197
+  },
+  {
+    "city": "Jeddah",
+    "countryCode": "SA",
+    "latitude": 21.49012,
+    "longitude": 39.18624,
+    "geonameId": 105343
+  },
+  {
+    "city": "Yangon",
+    "countryCode": "MM",
+    "latitude": 16.80528,
+    "longitude": 96.15611,
+    "geonameId": 1298824
+  },
+  {
+    "city": "Kabul",
+    "countryCode": "AF",
+    "latitude": 34.52813,
+    "longitude": 69.17233,
+    "geonameId": 1138958
+  },
+  {
+    "city": "Nairobi",
+    "countryCode": "KE",
+    "latitude": -1.28333,
+    "longitude": 36.81667,
+    "geonameId": 184745
+  },
+  {
+    "city": "Giza",
+    "countryCode": "EG",
+    "latitude": 30.00944,
+    "longitude": 31.20861,
+    "geonameId": 360995
+  },
+  {
+    "city": "Bamako",
+    "countryCode": "ML",
+    "latitude": 12.60915,
+    "longitude": -7.97522,
+    "geonameId": 2460596
+  },
+  {
+    "city": "Riyadh",
+    "countryCode": "SA",
+    "latitude": 24.68773,
+    "longitude": 46.72185,
+    "geonameId": 108410
+  },
+  {
+    "city": "New Taipei City",
+    "countryCode": "TW",
+    "latitude": 25.06199,
+    "longitude": 121.45703,
+    "geonameId": 12908892
+  },
+  {
+    "city": "Chattogram",
+    "countryCode": "BD",
+    "latitude": 22.3384,
+    "longitude": 91.83168,
+    "geonameId": 1205733
+  },
+  {
+    "city": "Addis Ababa",
+    "countryCode": "ET",
+    "latitude": 9.02497,
+    "longitude": 38.74689,
+    "geonameId": 344979
+  },
+  {
+    "city": "Los Angeles",
+    "countryCode": "US",
+    "latitude": 34.05223,
+    "longitude": -118.24368,
+    "geonameId": 5368361
+  },
+  {
+    "city": "Faisalabad",
+    "countryCode": "PK",
+    "latitude": 31.41554,
+    "longitude": 73.08969,
+    "geonameId": 1179400
+  },
+  {
+    "city": "Dubai",
+    "countryCode": "AE",
+    "latitude": 25.07725,
+    "longitude": 55.30927,
+    "geonameId": 292223
+  },
+  {
+    "city": "Yokohama",
+    "countryCode": "JP",
+    "latitude": 35.43333,
+    "longitude": 139.65,
+    "geonameId": 1848354
+  },
+  {
+    "city": "Casablanca",
+    "countryCode": "MA",
+    "latitude": 33.58831,
+    "longitude": -7.61138,
+    "geonameId": 2553604
+  },
+  {
+    "city": "Ibadan",
+    "countryCode": "NG",
+    "latitude": 7.37756,
+    "longitude": 3.90591,
+    "geonameId": 2339354
+  },
+  {
+    "city": "Ankara",
+    "countryCode": "TR",
+    "latitude": 39.91987,
+    "longitude": 32.85427,
+    "geonameId": 323786
+  },
+  {
+    "city": "Berlin",
+    "countryCode": "DE",
+    "latitude": 52.52437,
+    "longitude": 13.41053,
+    "geonameId": 2950159
+  },
+  {
+    "city": "Rawalpindi",
+    "countryCode": "PK",
+    "latitude": 33.59733,
+    "longitude": 73.0479,
+    "geonameId": 1166993
+  },
+  {
+    "city": "Durban",
+    "countryCode": "ZA",
+    "latitude": -29.8579,
+    "longitude": 31.0292,
+    "geonameId": 1007311
+  },
+  {
+    "city": "Busan",
+    "countryCode": "KR",
+    "latitude": 35.10168,
+    "longitude": 129.03004,
+    "geonameId": 1838524
+  },
+  {
+    "city": "Madrid",
+    "countryCode": "ES",
+    "latitude": 40.4165,
+    "longitude": -3.70256,
+    "geonameId": 3117735
+  },
+  {
+    "city": "Pyongyang",
+    "countryCode": "KP",
+    "latitude": 39.03385,
+    "longitude": 125.75432,
+    "geonameId": 1871859
+  },
+  {
+    "city": "Bursa",
+    "countryCode": "TR",
+    "latitude": 40.19559,
+    "longitude": 29.06013,
+    "geonameId": 750269
+  },
+  {
+    "city": "Quezon City",
+    "countryCode": "PH",
+    "latitude": 14.6488,
+    "longitude": 121.0509,
+    "geonameId": 1692192
+  },
+  {
+    "city": "Surabaya",
+    "countryCode": "ID",
+    "latitude": -7.24917,
+    "longitude": 112.75083,
+    "geonameId": 1625822
+  },
+  {
+    "city": "Incheon",
+    "countryCode": "KR",
+    "latitude": 37.45646,
+    "longitude": 126.70515,
+    "geonameId": 1843564
+  },
+  {
+    "city": "Caracas",
+    "countryCode": "VE",
+    "latitude": 10.48801,
+    "longitude": -66.87919,
+    "geonameId": 3646738
+  },
+  {
+    "city": "Kyiv",
+    "countryCode": "UA",
+    "latitude": 50.45466,
+    "longitude": 30.5238,
+    "geonameId": 703448
+  },
+  {
+    "city": "İzmir",
+    "countryCode": "TR",
+    "latitude": 38.41273,
+    "longitude": 27.13838,
+    "geonameId": 311046
+  },
+  {
+    "city": "Buenos Aires",
+    "countryCode": "AR",
+    "latitude": -34.61315,
+    "longitude": -58.37723,
+    "geonameId": 3435910
+  },
+  {
+    "city": "Taichung",
+    "countryCode": "TW",
+    "latitude": 24.1469,
+    "longitude": 120.6839,
+    "geonameId": 1668399
+  },
+  {
+    "city": "Toronto",
+    "countryCode": "CA",
+    "latitude": 43.65333,
+    "longitude": -79.38389,
+    "geonameId": 6167865
+  },
+  {
+    "city": "Quito",
+    "countryCode": "EC",
+    "latitude": -0.22985,
+    "longitude": -78.52495,
+    "geonameId": 3652462
+  },
+  {
+    "city": "Brisbane",
+    "countryCode": "AU",
+    "latitude": -27.46794,
+    "longitude": 153.02809,
+    "geonameId": 2174003
+  },
+  {
+    "city": "Luanda",
+    "countryCode": "AO",
+    "latitude": -8.83682,
+    "longitude": 13.23432,
+    "geonameId": 2240449
+  },
+  {
+    "city": "Osaka",
+    "countryCode": "JP",
+    "latitude": 34.69379,
+    "longitude": 135.50107,
+    "geonameId": 1853909
+  },
+  {
+    "city": "Kaohsiung",
+    "countryCode": "TW",
+    "latitude": 22.61626,
+    "longitude": 120.31333,
+    "geonameId": 1673820
+  },
+  {
+    "city": "Brooklyn",
+    "countryCode": "US",
+    "latitude": 40.6501,
+    "longitude": -73.94958,
+    "geonameId": 5110302
+  },
+  {
+    "city": "Guayaquil",
+    "countryCode": "EC",
+    "latitude": -2.19616,
+    "longitude": -79.88621,
+    "geonameId": 3657509
+  },
+  {
+    "city": "Belo Horizonte",
+    "countryCode": "BR",
+    "latitude": -19.92083,
+    "longitude": -43.93778,
+    "geonameId": 3470127
+  },
+  {
+    "city": "Salvador",
+    "countryCode": "BR",
+    "latitude": -12.97563,
+    "longitude": -38.49096,
+    "geonameId": 3450554
+  },
+  {
+    "city": "Abuja",
+    "countryCode": "NG",
+    "latitude": 9.05785,
+    "longitude": 7.49508,
+    "geonameId": 2352778
+  },
+  {
+    "city": "Gazipur",
+    "countryCode": "BD",
+    "latitude": 23.99844,
+    "longitude": 90.42234,
+    "geonameId": 1200109
+  },
+  {
+    "city": "Chicago",
+    "countryCode": "US",
+    "latitude": 41.85003,
+    "longitude": -87.65005,
+    "geonameId": 4887398
+  },
+  {
+    "city": "Bekasi",
+    "countryCode": "ID",
+    "latitude": -6.2349,
+    "longitude": 106.9896,
+    "geonameId": 1649378
+  },
+  {
+    "city": "Dakar",
+    "countryCode": "SN",
+    "latitude": 14.6937,
+    "longitude": -17.44406,
+    "geonameId": 2253354
+  },
+  {
+    "city": "Haiphong",
+    "countryCode": "VN",
+    "latitude": 20.86481,
+    "longitude": 106.68345,
+    "geonameId": 1581298
+  },
+  {
+    "city": "Mogadishu",
+    "countryCode": "SO",
+    "latitude": 2.03711,
+    "longitude": 45.34375,
+    "geonameId": 53654
+  },
+  {
+    "city": "Kumasi",
+    "countryCode": "GH",
+    "latitude": 6.68848,
+    "longitude": -1.62443,
+    "geonameId": 2298890
+  },
+  {
+    "city": "Bandung",
+    "countryCode": "ID",
+    "latitude": -6.92222,
+    "longitude": 107.60694,
+    "geonameId": 1650357
+  },
+  {
+    "city": "Medan",
+    "countryCode": "ID",
+    "latitude": 3.58333,
+    "longitude": 98.66667,
+    "geonameId": 1214520
+  },
+  {
+    "city": "Ouagadougou",
+    "countryCode": "BF",
+    "latitude": 12.36566,
+    "longitude": -1.53388,
+    "geonameId": 2357048
+  },
+  {
+    "city": "Fortaleza",
+    "countryCode": "BR",
+    "latitude": -3.71722,
+    "longitude": -38.54306,
+    "geonameId": 3399415
+  },
+  {
+    "city": "Cali",
+    "countryCode": "CO",
+    "latitude": 3.43054,
+    "longitude": -76.5199,
+    "geonameId": 3687925
+  },
+  {
+    "city": "Perth",
+    "countryCode": "AU",
+    "latitude": -31.95224,
+    "longitude": 115.8614,
+    "geonameId": 2063523
+  },
+  {
+    "city": "Daegu",
+    "countryCode": "KR",
+    "latitude": 35.87102,
+    "longitude": 128.60121,
+    "geonameId": 1835329
+  },
+  {
+    "city": "Algiers",
+    "countryCode": "DZ",
+    "latitude": 36.73225,
+    "longitude": 3.08746,
+    "geonameId": 2507480
+  },
+  {
+    "city": "Baku",
+    "countryCode": "AZ",
+    "latitude": 40.37767,
+    "longitude": 49.89201,
+    "geonameId": 587084
+  },
+  {
+    "city": "Nagoya",
+    "countryCode": "JP",
+    "latitude": 35.18147,
+    "longitude": 136.90641,
+    "geonameId": 1856057
+  },
+  {
+    "city": "Rome",
+    "countryCode": "IT",
+    "latitude": 41.89193,
+    "longitude": 12.51133,
+    "geonameId": 3169070
+  },
+  {
+    "city": "Queens",
+    "countryCode": "US",
+    "latitude": 40.68149,
+    "longitude": -73.83652,
+    "geonameId": 5133273
+  },
+  {
+    "city": "Mashhad",
+    "countryCode": "IR",
+    "latitude": 36.29807,
+    "longitude": 59.60567,
+    "geonameId": 124665
+  },
+  {
+    "city": "Gaziantep",
+    "countryCode": "TR",
+    "latitude": 37.05944,
+    "longitude": 37.3825,
+    "geonameId": 314830
+  },
+  {
+    "city": "Lubumbashi",
+    "countryCode": "CD",
+    "latitude": -11.66089,
+    "longitude": 27.47938,
+    "geonameId": 922704
+  },
+  {
+    "city": "Lusaka",
+    "countryCode": "ZM",
+    "latitude": -15.40669,
+    "longitude": 28.28713,
+    "geonameId": 909137
+  },
+  {
+    "city": "Santo Domingo",
+    "countryCode": "DO",
+    "latitude": 18.47186,
+    "longitude": -69.89232,
+    "geonameId": 3492908
+  },
+  {
+    "city": "Lomé",
+    "countryCode": "TG",
+    "latitude": 6.12874,
+    "longitude": 1.22154,
+    "geonameId": 2365267
+  },
+  {
+    "city": "Havana",
+    "countryCode": "CU",
+    "latitude": 23.13302,
+    "longitude": -82.38304,
+    "geonameId": 3553478
+  },
+  {
+    "city": "Paris",
+    "countryCode": "FR",
+    "latitude": 48.85341,
+    "longitude": 2.3488,
+    "geonameId": 2988507
+  },
+  {
+    "city": "Port Harcourt",
+    "countryCode": "NG",
+    "latitude": 4.77742,
+    "longitude": 7.0134,
+    "geonameId": 2324774
+  },
+  {
+    "city": "Pretoria",
+    "countryCode": "ZA",
+    "latitude": -25.74486,
+    "longitude": 28.18783,
+    "geonameId": 964137
+  },
+  {
+    "city": "Córdoba",
+    "countryCode": "AR",
+    "latitude": -31.40648,
+    "longitude": -64.18853,
+    "geonameId": 3860259
+  },
+  {
+    "city": "Mbuji-Mayi",
+    "countryCode": "CD",
+    "latitude": -6.13603,
+    "longitude": 23.58979,
+    "geonameId": 209228
+  },
+  {
+    "city": "Aleppo",
+    "countryCode": "SY",
+    "latitude": 36.20124,
+    "longitude": 37.16117,
+    "geonameId": 170063
+  },
+  {
+    "city": "Medellín",
+    "countryCode": "CO",
+    "latitude": 6.245,
+    "longitude": -75.57151,
+    "geonameId": 3674962
+  },
+  {
+    "city": "Brazzaville",
+    "countryCode": "CG",
+    "latitude": -4.26613,
+    "longitude": 15.28318,
+    "geonameId": 2260535
+  },
+  {
+    "city": "Tashkent",
+    "countryCode": "UZ",
+    "latitude": 41.26465,
+    "longitude": 69.21627,
+    "geonameId": 1512569
+  },
+  {
+    "city": "Almaty",
+    "countryCode": "KZ",
+    "latitude": 43.25249,
+    "longitude": 76.9115,
+    "geonameId": 1526384
+  },
+  {
+    "city": "Khartoum",
+    "countryCode": "SD",
+    "latitude": 15.55177,
+    "longitude": 32.53241,
+    "geonameId": 379252
+  },
+  {
+    "city": "Hamburg",
+    "countryCode": "DE",
+    "latitude": 53.55073,
+    "longitude": 9.99302,
+    "geonameId": 2911298
+  },
+  {
+    "city": "Sapporo",
+    "countryCode": "JP",
+    "latitude": 43.06667,
+    "longitude": 141.35,
+    "geonameId": 2128295
+  },
+  {
+    "city": "Accra",
+    "countryCode": "GH",
+    "latitude": 5.55602,
+    "longitude": -0.1969,
+    "geonameId": 2306104
+  },
+  {
+    "city": "Sanaa",
+    "countryCode": "YE",
+    "latitude": 15.35452,
+    "longitude": 44.20646,
+    "geonameId": 71137
+  },
+  {
+    "city": "Conakry",
+    "countryCode": "GN",
+    "latitude": 9.53795,
+    "longitude": -13.67729,
+    "geonameId": 2422465
+  },
+  {
+    "city": "Tijuana",
+    "countryCode": "MX",
+    "latitude": 32.5027,
+    "longitude": -117.00371,
+    "geonameId": 3981609
+  },
+  {
+    "city": "Beirut",
+    "countryCode": "LB",
+    "latitude": 33.89332,
+    "longitude": 35.50157,
+    "geonameId": 276781
+  },
+  {
+    "city": "Bucharest",
+    "countryCode": "RO",
+    "latitude": 44.43225,
+    "longitude": 26.10626,
+    "geonameId": 683506
+  },
+  {
+    "city": "Camayenne",
+    "countryCode": "GN",
+    "latitude": 9.535,
+    "longitude": -13.68778,
+    "geonameId": 2422488
+  },
+  {
+    "city": "Kakamega",
+    "countryCode": "KE",
+    "latitude": 0.28422,
+    "longitude": 34.75229,
+    "geonameId": 195272
+  },
+  {
+    "city": "Tainan",
+    "countryCode": "TW",
+    "latitude": 22.99259,
+    "longitude": 120.20507,
+    "geonameId": 1668355
+  },
+  {
+    "city": "Omdurman",
+    "countryCode": "SD",
+    "latitude": 15.64453,
+    "longitude": 32.47773,
+    "geonameId": 365137
+  },
+  {
+    "city": "Davao",
+    "countryCode": "PH",
+    "latitude": 7.07306,
+    "longitude": 125.61278,
+    "geonameId": 1715348
+  },
+  {
+    "city": "Iztapalapa",
+    "countryCode": "MX",
+    "latitude": 19.35529,
+    "longitude": -99.06224,
+    "geonameId": 3526683
+  },
+  {
+    "city": "Santa Cruz de la Sierra",
+    "countryCode": "BO",
+    "latitude": -17.78629,
+    "longitude": -63.18117,
+    "geonameId": 3904906
+  },
+  {
+    "city": "Abu Dhabi",
+    "countryCode": "AE",
+    "latitude": 24.45118,
+    "longitude": 54.39696,
+    "geonameId": 292968
+  },
+  {
+    "city": "Sharjah",
+    "countryCode": "AE",
+    "latitude": 25.3342,
+    "longitude": 55.41221,
+    "geonameId": 292672
+  },
+  {
+    "city": "Montréal",
+    "countryCode": "CA",
+    "latitude": 45.50884,
+    "longitude": -73.58781,
+    "geonameId": 6077243
+  },
+  {
+    "city": "Maracaibo",
+    "countryCode": "VE",
+    "latitude": 10.64232,
+    "longitude": -71.61089,
+    "geonameId": 3633009
+  },
+  {
+    "city": "Minsk",
+    "countryCode": "BY",
+    "latitude": 53.90019,
+    "longitude": 27.56653,
+    "geonameId": 625144
+  },
+  {
+    "city": "Budapest",
+    "countryCode": "HU",
+    "latitude": 47.49835,
+    "longitude": 19.04045,
+    "geonameId": 3054643
+  },
+  {
+    "city": "Caloocan",
+    "countryCode": "PH",
+    "latitude": 14.64953,
+    "longitude": 120.96788,
+    "geonameId": 1720151
+  },
+  {
+    "city": "Warsaw",
+    "countryCode": "PL",
+    "latitude": 52.22977,
+    "longitude": 21.01178,
+    "geonameId": 756135
+  }
+]
